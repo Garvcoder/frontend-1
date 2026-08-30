@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aetheria — Book a Jump</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">aetheria.</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="terminals.html">Terminals</a>
+      <a class="active" href="book.html">Book a jump</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="page-title booking-title">
+      <p class="small-label"><span class="star yellow">✦</span> 03 — DISPATCH</p>
+      <h1>Where are you<br><em>going next?</em></h1>
+      <p>Fill in the details below and we'll check the network for a suitable corridor.</p>
+    </section>
+
+    <section class="booking-layout">
+      <form class="booking-form">
+        <div class="form-grid">
+          <label>Full name
+            <input type="text" name="name" placeholder="Alex Morgan" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" placeholder="alex@example.com" required>
+          </label>
+          <label>Passengers
+            <input type="number" name="passengers" min="1" max="8" placeholder="1" required>
+          </label>
+          <label>Destination
+            <select name="destination" required>
+              <option value="">Choose a hub</option>
+              <option>Singapore</option>
+              <option>Tokyo</option>
+              <option>London</option>
+              <option>Dubai</option>
+              <option>New York</option>
+              <option>Paris</option>
+            </select>
+          </label>
+        </div>
+
+        <label>Departure date and time
+          <input type="datetime-local" name="date" required>
+        </label>
+
+        <fieldset>
+          <legend>Choose your cabin</legend>
+          <label class="radio"><input type="radio" name="cabin" checked> Standard</label>
+          <label class="radio"><input type="radio" name="cabin"> Quiet cabin</label>
+          <label class="radio"><input type="radio" name="cabin"> Priority</label>
+        </fieldset>
+
+        <label class="check">
+          <input type="checkbox" required>
+          I understand that the final departure depends on live network conditions.
+        </label>
+
+        <button class="button" type="submit">Check availability</button>
+      </form>
+
+      <aside class="status">
+        <div class="status-top">
+          <span class="status-dot"></span>
+          <span>Network status</span>
+          <strong>Stable</strong>
+        </div>
+        <div class="pulse-ring">
+          <div></div>
+        </div>
+        <h2>You're good to go.</h2>
+        <p>The main Aetheria network is operating normally. We check the exact corridor again before every departure.</p>
+        <div class="status-info">
+          <div><span>Field sync</span><b>99.98%</b></div>
+          <div><span>Core temperature</span><b>04.8 K</b></div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer>AETHERIA / PLEASE ARRIVE 12 MINUTES BEFORE DEPARTURE</footer>
+</body>
+</html>
